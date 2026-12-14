@@ -1,0 +1,54 @@
+{
+ "params": {
+  "q": 8380417,
+  "N": 1024,
+  "p_plain": 8192,
+  "sigma_e": 3.2,
+  "B_e": 19,
+  "kappa": 4,
+  "N_mask": 2048
+ },
+ "worst_case_correct_K20": true,
+ "kem": {
+  "mode": "ML-KEM-512 (kyber-py)",
+  "pairs": 190,
+  "seconds_all_pairs": 2.4721899032592773
+ },
+ "per_model": {
+  "8739973": {
+   "d": 8739973,
+   "m_polys": 8536,
+   "commit_s": 0.939450740814209,
+   "commit_bytes": 11776.0,
+   "mask_s_per_client": 2.0401151180267334,
+   "bucket_unmask_decode_s": 5.61809515953064,
+   "bucket_sum_exact": true,
+   "pair_seed_reveals": 64,
+   "payload_bytes": {
+    "fp32": 34959892,
+    "int8": 8739973,
+    "masked_zq_23bit": 25127422.375,
+    "jl_sketch_64": 256
+   },
+   "host": "local"
+  },
+  "11172805": {
+   "d": 11172805,
+   "m_polys": 10911,
+   "commit_s": 1.3059072494506836,
+   "commit_bytes": 11776.0,
+   "mask_s_per_client": 2.6898458003997803,
+   "bucket_unmask_decode_s": 6.978034973144531,
+   "bucket_sum_exact": true,
+   "pair_seed_reveals": 64,
+   "payload_bytes": {
+    "fp32": 44691220,
+    "int8": 11172805,
+    "masked_zq_23bit": 32121814.375,
+    "jl_sketch_64": 256
+   },
+   "host": "local"
+  }
+ },
+ "ntt_correct": true
+}

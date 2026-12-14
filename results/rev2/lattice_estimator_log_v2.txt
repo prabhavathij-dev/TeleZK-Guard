@@ -1,0 +1,11 @@
+lattice-estimator commit 7d59f866655362ea8eab803dbc833710c2bc362a (2026-11-09); Kaggle CPU notebook telezk-guard-lattice-estimator v2 (1005 s)
+RLWE masking N'=2048 (q=8380417, ternary secret, DG sigma=3.2, m = 2048*ceil(d/2048))
+  rough (ADPS16 core-SVP): usvp rop 2^301.9 beta 1034 ; dual_hybrid rop 2^287.9 beta 986
+  full (MATZOV): usvp 2^321.4 (1034); bdd 2^318.5 (1022); dual 2^331.0 (1065); dual_hybrid 2^308.7 (984); bdd_mitm_hybrid 2^484.4
+MLWE hiding kappa*N=4096
+  rough: usvp inf ; dual_hybrid inf
+  full (MATZOV): bdd 2^515.8 beta 1697 ; bdd_hybrid 2^515.8 ; others inf
+RLWE masking N=1024 (rejected)
+  rough: usvp 2^126.4 beta 433 ; dual_hybrid 2^123.0 beta 421
+  full: dual_hybrid 2^148.7 (415); bdd 2^150.4 ; usvp 2^152.6 ; dual 2^156.8
+MSIS binding n=4096, m=11181056, l_inf 254: estimator failed (OverflowError 34, numerical result out of range) for both cost models

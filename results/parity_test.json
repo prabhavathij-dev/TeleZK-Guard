@@ -1,0 +1,23 @@
+{
+ "typical": {
+  "integer_sums_equal": true,
+  "bucket_means_max_abs_diff": 0.0,
+  "median_update_max_abs_diff": 0.0,
+  "saturated_fraction": 8.333333333333333e-07,
+  "relative_quantization_error_of_update": 0.02989094755382838
+ },
+ "extreme": {
+  "integer_sums_equal": true,
+  "bucket_means_max_abs_diff": 0.0,
+  "median_update_max_abs_diff": 0.0,
+  "saturated_fraction": 0.0103275,
+  "relative_quantization_error_of_update": 0.9877067632009036
+ },
+ "scale_boundary": {
+  "integer_sums_equal": true,
+  "bucket_means_max_abs_diff": 0.0,
+  "median_update_max_abs_diff": 0.0,
+  "saturated_fraction": 0.005915,
+  "relative_quantization_error_of_update": 0.04131176636840788
+ }
+}
